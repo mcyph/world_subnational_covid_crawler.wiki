@@ -56,7 +56,7 @@ Cases by region:
 
 ## WA
 
-Cases by region:
+New cases by region:
 
 ![Cases by region](https://github.com/mcyph/covid_19_au_grab/blob/master/output_graphs/DT_NEW_CASES_BY_REGION%20(wa).png)
 
