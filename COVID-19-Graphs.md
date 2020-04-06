@@ -60,4 +60,9 @@ New cases by region:
 
 ![Cases by region](https://github.com/mcyph/covid_19_au_grab/blob/master/output_graphs/DT_NEW_CASES_BY_REGION%20(wa).png)
 
+Total cases by region (there aren't many samples yet, but are more specific than data used for the new cases):
+
+![Cases by region](https://github.com/mcyph/covid_19_au_grab/blob/master/output_graphs/DT_CASES_BY_REGION%20(wa)%20(a-l).png)
+
+![Cases by region](https://github.com/mcyph/covid_19_au_grab/blob/master/output_graphs/DT_CASES_BY_REGION%20(wa)%20(m-z).png)
 
