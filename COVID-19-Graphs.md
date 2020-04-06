@@ -30,6 +30,10 @@ Age breakdown for female and male respectively:
 
 ![Age breakdown](https://github.com/mcyph/covid_19_au_grab/blob/master/output_graphs/DT_AGE_MALE%20(vic).png)
 
+Source of infection:
+
+![Source of infection](https://github.com/mcyph/covid_19_au_grab/blob/master/output_graphs/DT_SOURCE_OF_INFECTION%20(vic).png)
+
 Cases by region
 
 ![Cases by region](https://github.com/mcyph/covid_19_au_grab/blob/master/output_graphs/DT_CASES_BY_REGION%20(vic)%20(a-l).png)
@@ -47,6 +51,10 @@ Age breakdown for female and male respectively:
 Cases by region:
 
 ![Cases by region](https://github.com/mcyph/covid_19_au_grab/blob/master/output_graphs/DT_CASES_BY_REGION%20(nsw).png)
+
+Source of infection:
+
+![Source of infection](https://github.com/mcyph/covid_19_au_grab/blob/master/output_graphs/DT_SOURCE_OF_INFECTION%20(nsw).png)
 
 ## QLD
 
@@ -66,3 +74,15 @@ Total cases by region (there aren't many samples yet, but are more specific than
 
 ![Cases by region](https://github.com/mcyph/covid_19_au_grab/blob/master/output_graphs/DT_CASES_BY_REGION%20(wa)%20(m-z).png)
 
+
+## ACT
+
+Source of infection:
+
+![Source of infection](https://github.com/mcyph/covid_19_au_grab/blob/master/output_graphs/DT_SOURCE_OF_INFECTION%20(act).png)
+
+## SA
+
+Source of infection:
+
+![Source of infection](https://github.com/mcyph/covid_19_au_grab/blob/master/output_graphs/DT_SOURCE_OF_INFECTION%20(sa).png)
