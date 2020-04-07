@@ -2,6 +2,8 @@ These graphs were created using automatically crawled data, and there are probab
 
 Please do **not** use these for any important decision-making purposes!
 
+Graphs which have y-axis values greater than 50 are on a logarithmic scale, so as to give an idea whether the rate of increase is slowing.
+
 ## Australia-Wide
 
 Number positive cases:
