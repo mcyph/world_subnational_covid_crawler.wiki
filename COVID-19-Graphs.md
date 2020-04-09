@@ -56,7 +56,7 @@ Age breakdown for female and male respectively:
 
 Cases by region:
 
-![Cases by region](https://github.com/mcyph/covid_19_au_grab/blob/master/output_graphs/DT_CASES_BY_REGION%20(nsw).png)
+![Cases by region](https://github.com/mcyph/covid_19_au_grab/blob/master/output_graphs/DT_CASES_BY_LHA%20(nsw).png)
 
 Source of infection:
 
